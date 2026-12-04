@@ -64,6 +64,8 @@ I fix bugs in open-source testing tools. Merged so far:
 
 | Project | Pull request | Merged |
 |---|---|---|
+| TestNG | [#3638](https://github.com/testng-team/testng/pull/3638): `testng.test.classpath` entries through a symlink now match on Windows too, which turned TestNG's Windows CI green again | Nov 2026 |
+| TestNG | [#3637](https://github.com/testng-team/testng/pull/3637): the HTML report's total running time stops adding up tests that ran in parallel. Fixes [#1423](https://github.com/testng-team/testng/issues/1423), open since 2017 | Nov 2026 |
 | TestNG | [#3636](https://github.com/testng-team/testng/pull/3636): the parallel data-provider test now runs on all three thread-pool modes. Fixes [#3623](https://github.com/testng-team/testng/issues/3623) | Nov 2026 |
 | TestNG | [#3622](https://github.com/testng-team/testng/pull/3622): `testng.test.classpath` entries such as `./out`, a symlink or a `.jar` path made package scans find no tests. Fixes [#573](https://github.com/testng-team/testng/issues/573), open since 2014 | Nov 2026 |
 | TestNG docs | [#89](https://github.com/testng-team/testng-team.github.io/pull/89): what `testng.test.classpath` does | Nov 2026 |
