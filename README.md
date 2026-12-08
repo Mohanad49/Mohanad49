@@ -18,8 +18,8 @@ I'm a QA engineer. By day I own quality on a live, payment-integrated platform a
 **Blue Ribbon**, where I authored **5,000+ test cases**, drove **600+ defects to
 resolution**, and took the team from testing everything by hand to **85% of the
 admin-portal regression suite running on one command in CI**. Over the summer of 2026 I tested Egypt's
-national data-protection regulator platform (MCIT PDPC) at **Atos**, mostly at the API
-layer, where the useful bugs were the ones the interface could not show me.
+national data-protection regulator platform (MCIT PDPC) at **Atos**: test design across
+25 user stories, and API tests that found the bugs the interface could not show me.
 
 The repositories below are the same discipline applied in public. Every one of them runs
 on a schedule, and the badges are live, including one that is red on purpose and one
@@ -68,7 +68,7 @@ I fix bugs in the open-source testing tools I use. The three I'd point to first:
 | TestNG | [#3637](https://github.com/testng-team/testng/pull/3637): the HTML report's total running time stops adding up tests that ran in parallel. Fixes [#1423](https://github.com/testng-team/testng/issues/1423), open since 2017 | Nov 2026 |
 | TestNG | [#3638](https://github.com/testng-team/testng/pull/3638): class path entries reached through a symlink now match on Windows too, which turned TestNG's Windows CI green again | Nov 2026 |
 
-**[All 7 merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMohanad49+-user%3AMohanad49+-user%3AAhmedWaleedElFar&type=pullrequests)**
+**[All 8 merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMohanad49+-user%3AMohanad49+-user%3AAhmedWaleedElFar&type=pullrequests)**
 
 ## What I work with
 
