@@ -68,7 +68,7 @@ I fix bugs in the open-source testing tools I use. The three I'd point to first:
 | TestNG | [#3637](https://github.com/testng-team/testng/pull/3637): the HTML report's total running time stops adding up tests that ran in parallel. Fixes [#1423](https://github.com/testng-team/testng/issues/1423), open since 2017 | Nov 2026 |
 | TestNG | [#3638](https://github.com/testng-team/testng/pull/3638): class path entries reached through a symlink now match on Windows too, which turned TestNG's Windows CI green again | Nov 2026 |
 
-**[All 8 merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMohanad49+-user%3AMohanad49+-user%3AAhmedWaleedElFar&type=pullrequests)**
+**[All 12 merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMohanad49+-user%3AMohanad49+-user%3AAhmedWaleedElFar&type=pullrequests)**
 
 ## What I work with
 
