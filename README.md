@@ -21,9 +21,10 @@ admin-portal regression suite running on one command in CI**. Over the summer of
 national data-protection regulator platform (MCIT PDPC) at **Atos**: test design across
 25 user stories, and API tests that found the bugs the interface could not show me.
 
-The repositories below are the same discipline applied in public. Every one of them runs
-on a schedule, and the badges are live, including one that is red on purpose and one
-repo that has no badge at all because a real product gate in it is failing.
+The repositories below are the same discipline applied in public. Seven of them run every
+night, the LLM harness replays its recorded runs every week, and the JMeter report's checks
+run on each push. The badges are live, including one that is red on purpose, and one repo
+has no badge at all because a real product gate in it is failing.
 
 ## Featured work
 
@@ -55,20 +56,21 @@ is failing. **[Allure report →](https://mohanad49.github.io/caldiy-qa-strategy
 | **[open-source-webapp-qa-portfolio](https://github.com/Mohanad49/open-source-webapp-qa-portfolio)** [![CI](https://github.com/Mohanad49/open-source-webapp-qa-portfolio/actions/workflows/qa.yml/badge.svg)](https://github.com/Mohanad49/open-source-webapp-qa-portfolio/actions/workflows/qa.yml) | 70 checks over auth, forms, waits, tables, alerts and uploads: the Selenium predecessor to the Playwright work above | Selenium · pytest |
 | **[github-api-tests](https://github.com/Mohanad49/github-api-tests)** [![CI](https://github.com/Mohanad49/github-api-tests/actions/workflows/api-tests.yml/badge.svg)](https://github.com/Mohanad49/github-api-tests/actions/workflows/api-tests.yml) | REST coverage with JSON Schema validation, negative cases, and a client that paces itself against GitHub's secondary rate limits | Python · requests · pytest |
 | **[api-testing-framework-ci](https://github.com/Mohanad49/api-testing-framework-ci)** [![CI](https://github.com/Mohanad49/api-testing-framework-ci/actions/workflows/api-evidence.yml/badge.svg)](https://github.com/Mohanad49/api-testing-framework-ci/actions/workflows/api-evidence.yml) | Full CRUD lifecycle with auth, data-driven payloads and a published evidence hub | Postman · Newman |
-| **[wikipedia-maestro](https://github.com/Mohanad49/wikipedia-maestro)** | Mobile flows on a real Android app, on an emulator, in CI | Maestro · Android |
-| **[jmeter_performance_testing_report](https://github.com/Mohanad49/jmeter_performance_testing_report)** | Load testing a prediction API and reporting latency against explicit acceptance criteria | JMeter · Python |
+| **[wikipedia-maestro](https://github.com/Mohanad49/wikipedia-maestro)** [![CI](https://github.com/Mohanad49/wikipedia-maestro/actions/workflows/maestro.yml/badge.svg)](https://github.com/Mohanad49/wikipedia-maestro/actions/workflows/maestro.yml) | Mobile flows on a real Android app, on an emulator, in CI | Maestro · Android |
+| **[jmeter_performance_testing_report](https://github.com/Mohanad49/jmeter_performance_testing_report)** [![CI](https://github.com/Mohanad49/jmeter_performance_testing_report/actions/workflows/api-tests.yml/badge.svg)](https://github.com/Mohanad49/jmeter_performance_testing_report/actions/workflows/api-tests.yml) | Load testing a prediction API and reporting latency against explicit acceptance criteria | JMeter · Python |
 
 ## Open source contributions
 
-I fix bugs in the open-source testing tools I use. The three I'd point to first:
+I fix bugs in open-source testing tools. Maintainers have merged 100+ of my pull requests. The four I'd point to first:
 
 | Project | Pull request | Merged |
 |---|---|---|
 | TestNG | [#3622](https://github.com/testng-team/testng/pull/3622): `testng.test.classpath` entries such as `./out`, a symlink or a `.jar` path made package scans find no tests. Fixes [#573](https://github.com/testng-team/testng/issues/573), open since 2014 | Nov 2026 |
-| TestNG | [#3637](https://github.com/testng-team/testng/pull/3637): the HTML report's total running time stops adding up tests that ran in parallel. Fixes [#1423](https://github.com/testng-team/testng/issues/1423), open since 2017 | Nov 2026 |
-| TestNG | [#3638](https://github.com/testng-team/testng/pull/3638): class path entries reached through a symlink now match on Windows too, which turned TestNG's Windows CI green again | Nov 2026 |
+| pytest | [#15492](https://github.com/pytest-dev/pytest/pull/15492): attributes recorded with `record_xml_attribute` reach the JUnit XML report when the tests run under pytest-xdist. Fixes [#8654](https://github.com/pytest-dev/pytest/issues/8654), open since 2020 | Dec 2026 |
+| Mocha | [#6497](https://github.com/mochajs/mocha/pull/6497): Mocha fails with an error that names the file when a test file never finishes loading, instead of exiting with success and no output. Fixes [#4948](https://github.com/mochajs/mocha/issues/4948), open since 2022 | Dec 2026 |
+| REST Assured | [#2098](https://github.com/rest-assured/rest-assured/pull/2098): RestAssuredMockMvc stops clearing a Spring Security context it did not set. Fixes [#1617](https://github.com/rest-assured/rest-assured/issues/1617), open since 2022 | Dec 2026 |
 
-**[All 22 merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMohanad49+-user%3AMohanad49+-user%3AAhmedWaleedElFar&type=pullrequests)**
+**[All merged pull requests, 100+ →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMohanad49+-user%3AMohanad49+-user%3AAhmedWaleedElFar&type=pullrequests)**
 
 ## What I work with
 
